@@ -16,7 +16,7 @@ Dependencies:
 ## Configuration
 The soundpack is configurable using the file `soundpack.IS_THAT_THE_BIKE_OF_EIGHTY_SEVEN.cfg` found inside `BepInEx/config` after launching the game with the mod loaded at least once.
 
-There's also an example copy on GitHub: [soundpack.IS_THAT_THE_BIKE_OF_EIGHTY_SEVEN.cfg](soundpack.IS_THAT_THE_BIKE_OF_EIGHTY_SEVEN.cfg)
+There's also an example copy on GitHub: [soundpack.IS_THAT_THE_BIKE_OF_EIGHTY_SEVEN.cfg](https://github.com/comfiestsofa/IS_THAT_THE_BIKE_OF_87/blob/master/soundpack.IS_THAT_THE_BIKE_OF_EIGHTY_SEVEN.cfg)
 
 What each option does is explained in the settings file itself.
 
