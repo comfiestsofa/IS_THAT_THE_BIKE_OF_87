@@ -25,7 +25,7 @@ What each option does is explained in the settings file itself.
 ## Source code & assets on GitHub
 GitHub: https://github.com/comfiestsofa/IS_THAT_THE_BIKE_OF_87
 
-Includes source assets in WAV format. The files the mod uses in are compressed with [aoTuV b6.03 Ogg Vorbis](https://ao-yumi.github.io/aotuv_web/binary/aoTuV_b6.03_2020.7z) (`venc64 -q10`) to reduce filesize.
+Includes source assets in WAV format. The files in the mod are compressed with [aoTuV b6.03 Ogg Vorbis](https://ao-yumi.github.io/aotuv_web/binary/aoTuV_b6.03_2020.7z) (`venc64 -q10`) to reduce filesize.
 
 ## Credits
 * Dinobat SFM for the original "Har Har" meme, which the sounds in this repo were extracted from: https://www.youtube.com/watch?v=CkvODtzWTRo
