@@ -1,0 +1,147 @@
+{
+	"replacements": [
+		// Style 1
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "1"
+			},
+			"matches": [
+				"*:enemy tricycle bell01",
+				"*:enemy tricycle bell02",
+				"*:enemy tricycle bell03"
+			],
+			"sounds": [
+				{
+					"sound": "har-single.ogg"
+				}
+			]
+		},
+
+		// Style 2
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "2"
+			},
+			"matches": [
+				"*:enemy tricycle bell01",
+				"*:enemy tricycle bell02",
+				"*:enemy tricycle bell03"
+			],
+			"sounds": [
+				{
+					"sound": "har1.ogg"
+				}
+			]
+		},
+
+		// Style 3
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "3"
+			},
+			"matches": "*:enemy tricycle bell01",
+			"sounds": [
+				{
+					"sound": "har1.ogg"
+				}
+			]
+		},
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "3"
+			},
+			"matches": "*:enemy tricycle bell02",
+			"sounds": [
+				{
+					"sound": "har2.ogg"
+				}
+			]
+		},
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "3"
+			},
+			"matches": "*:enemy tricycle bell03",
+			"sounds": [
+				{
+					"sound": "har3.ogg",
+					"weight": 1
+				},
+				{
+					"sound": "har4.ogg",
+					"weight": 1
+				}
+			]
+		},
+
+		// Style 4
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "4"
+			},
+			"matches": "*:enemy tricycle bell01",
+			"sounds": [
+				{
+					"sound": "har1.ogg"
+				}
+			]
+		},
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "4"
+			},
+			"matches": "*:enemy tricycle bell02",
+			"sounds": [
+				{
+					"sound": "har2.ogg"
+				}
+			]
+		},
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "4"
+			},
+			"matches": "*:enemy tricycle bell03",
+			"sounds": [
+				{
+					"sound": "har34.ogg"
+				}
+			]
+		},
+
+		// Style 5
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "5"
+			},
+			"matches": [
+				"*:enemy tricycle bell01",
+				"*:enemy tricycle bell02",
+				"*:enemy tricycle bell03"
+			],
+			"sounds": [
+				{
+					"sound": "har-full.ogg"
+				}
+			]
+		}
+	]
+}

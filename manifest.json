@@ -1,0 +1,10 @@
+{
+	"name": "IS_THAT_THE_BIKE_OF_87",
+	"version_number": "1.0.0",
+	"description": "Replaces Bella's tricycle bell & screaming sounds with sounds from the \"Har Har\" FNAF meme. Technically an accessibility mod requested by my friend because she has high-frequency hearing loss that makes it almost impossible to hear bicycle bells.",
+	"website_url": "https://github.com/comfiestsofa/IS_THAT_THE_BIKE_OF_87",
+	"dependencies": [
+		"BepInEx-BepInExPack-5.4.2305",
+		"loaforc-loaforcsSoundAPI-2.0.13"
+	]
+}

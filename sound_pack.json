@@ -1,0 +1,14 @@
+{
+	"name": "IS_THAT_THE_BIKE_OF_EIGHTY_SEVEN",
+	"version": "1.0.0",
+	"config": {
+		"Settings:Bell Sound Style": {
+			"description": "Valid values are 0, 1, 2, 3, 4, 5.\n\nStyle 0 restores the vanilla bell sound.\n\nStyle 1 is the default, and replaces the bell ring with a single \"har\", which is recommended for having the least impact on gameplay if you've memorized Bella's bell ring pattern (\"1 ring, 2 rings, spam\").\n\nStyle 2 replaces the bell ring with the full first \"har har har-har har\", or at least tries to (it gets cut off around the second \"har\").\n\nStyle 3 cuts up the \"har har har-har har\" into 4 separate parts and randomizes them.\n\nStyle 4 does the same as Style 3, but combines the 3rd and 4th parts (which effectively means you only ever hear the beginning of the 3rd part).\n\nStyle 5 just provides Unity the entire first half of the song, which basically means it's generally functionally identical to Style 1.",
+			"default": "1"
+		},
+		"Settings:Replace Bella Screaming": {
+			"description": "Valid values are true or false.\n\nIf true (default), replaces Bella's screaming with the parody of The Living Tombstone's \"Five Nights at Freddy's\" song that is found in the second half of the \"Har Har\" meme video.\n\nIf false, leaves Bella's screaming alone.",
+			"default": true
+		}
+	}
+}
