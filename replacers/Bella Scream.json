@@ -1,15 +1,15 @@
 {
 	"replacements": [
 		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Replace Bella Screaming",
+				"value": true
+			},
 			"matches": "*:enemy tricycle attack loop",
 			"sounds": [
 				{
-					"sound": "har-tlt.ogg",
-					"condition": {
-						"type": "config",
-						"config": "Settings:Replace Bella Screaming",
-						"value": true
-					}
+					"sound": "har-tlt.ogg"
 				}
 			]
 		}
