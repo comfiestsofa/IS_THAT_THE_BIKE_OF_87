@@ -13,6 +13,8 @@ Dependencies:
 * `BepInEx-BepInExPack`
 * `loaforc-loaforcsSoundAPI`
 
+Thunderstore: https://thunderstore.io/c/repo/p/comfiestsofa/IS_THAT_THE_BIKE_OF_87/
+
 ## Configuration
 The soundpack is configurable using the file `soundpack.IS_THAT_THE_BIKE_OF_EIGHTY_SEVEN.cfg` found inside `BepInEx/config` after launching the game with the mod loaded at least once.
 
