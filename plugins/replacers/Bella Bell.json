@@ -18,6 +18,26 @@
 				}
 			]
 		},
+		// Style 1 Global
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "1"
+			},
+			"matches": [
+				"*:enemy tricycle bell global01",
+				"*:enemy tricycle bell global02",
+				"*:enemy tricycle bell global03"
+			],
+			"sounds": [
+				{
+					"sound": "har-single-reverb.ogg"
+				}
+			]
+		},
+
+		// ----------------------------------------------------------------------------------------------------
 
 		// Style 2
 		{
@@ -37,6 +57,26 @@
 				}
 			]
 		},
+		// Style 2 Global
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "2"
+			},
+			"matches": [
+				"*:enemy tricycle bell global01",
+				"*:enemy tricycle bell global02",
+				"*:enemy tricycle bell global03"
+			],
+			"sounds": [
+				{
+					"sound": "har1-reverb.ogg"
+				}
+			]
+		},
+
+		// ----------------------------------------------------------------------------------------------------
 
 		// Style 3
 		{
@@ -83,6 +123,53 @@
 				}
 			]
 		},
+		// Style 3 Global
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "3"
+			},
+			"matches": "*:enemy tricycle bell global01",
+			"sounds": [
+				{
+					"sound": "har1-reverb.ogg"
+				}
+			]
+		},
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "3"
+			},
+			"matches": "*:enemy tricycle bell global02",
+			"sounds": [
+				{
+					"sound": "har2-reverb.ogg"
+				}
+			]
+		},
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "3"
+			},
+			"matches": "*:enemy tricycle bell global03",
+			"sounds": [
+				{
+					"sound": "har3-reverb.ogg",
+					"weight": 1
+				},
+				{
+					"sound": "har4-reverb.ogg",
+					"weight": 1
+				}
+			]
+		},
+
+		// ----------------------------------------------------------------------------------------------------
 
 		// Style 4
 		{
@@ -124,6 +211,48 @@
 				}
 			]
 		},
+		// Style 4 Global
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "4"
+			},
+			"matches": "*:enemy tricycle bell global01",
+			"sounds": [
+				{
+					"sound": "har1-reverb.ogg"
+				}
+			]
+		},
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "4"
+			},
+			"matches": "*:enemy tricycle bell global02",
+			"sounds": [
+				{
+					"sound": "har2-reverb.ogg"
+				}
+			]
+		},
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "4"
+			},
+			"matches": "*:enemy tricycle bell global03",
+			"sounds": [
+				{
+					"sound": "har34-reverb.ogg"
+				}
+			]
+		},
+
+		// ----------------------------------------------------------------------------------------------------
 
 		// Style 5
 		{
@@ -140,6 +269,24 @@
 			"sounds": [
 				{
 					"sound": "har-full.ogg"
+				}
+			]
+		},
+		// Style 5 Global
+		{
+			"condition": {
+				"type": "config",
+				"config": "Settings:Bell Sound Style",
+				"value": "5"
+			},
+			"matches": [
+				"*:enemy tricycle bell global01",
+				"*:enemy tricycle bell global02",
+				"*:enemy tricycle bell global03"
+			],
+			"sounds": [
+				{
+					"sound": "har-full-reverb.ogg"
 				}
 			]
 		}
